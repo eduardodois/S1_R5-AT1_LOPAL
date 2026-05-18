@@ -1,9 +1,26 @@
-let num
-let multi
+let escolha;
+
 do {
-    num = Number(prompt("Insira um numero"))
-} while (isNaN(num) || num < 1);
-for (let i = 1; i <= 10; i++){
-   multi = num*i
-    alert(`${num} * ${i} = ${multi}`)
-  }
+    escolha = prompt(
+        "Escolha uma opção:\n" +
+        "1 - Inserir produto\n" +
+        "2 - Listar produtos\n" +
+        "3 - Sair"
+    );
+
+    switch (escolha) {
+        case "1":
+            alert("Você selecionou: Inserir produto");
+            break;
+        case "2":
+            alert("Você selecionou: Listar produtos");
+            break;
+        case "3":
+            alert("Sistema encerrado");
+            break;
+        default:
+            alert("Opção inválida! Tente novamente.");
+            break;
+    }
+} while (escolha !== "3");
+alert("Sistema finalizado")
